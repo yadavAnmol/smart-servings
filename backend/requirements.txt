@@ -1,0 +1,13 @@
+fastapi[standard]
+sqlalchemy
+psycopg[binary]
+python-dotenv
+pydantic-settings
+httpx
+pandas
+numpy
+scikit-learn
+python-multipart
+passlib[bcrypt]
+pyjwt
+uvicorn
